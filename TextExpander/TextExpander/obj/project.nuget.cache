@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "j0rByVuQMLM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\WorkBuddy\\TextExpander\\TextExpander\\TextExpander.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

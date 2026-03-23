@@ -1,0 +1,14 @@
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\bin\Debug\net48\TextExpander.exe.config
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\bin\Debug\net48\TextExpander.exe
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\bin\Debug\net48\TextExpander.pdb
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\bin\Debug\net48\Newtonsoft.Json.dll
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.csproj.AssemblyReference.cache
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.MainForm.resources
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.csproj.GenerateResource.cache
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.AssemblyInfoInputs.cache
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.AssemblyInfo.cs
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpa.BE70F3A4.Up2Date
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.exe
+C:\Users\Administrator\WorkBuddy\TextExpander\TextExpander\obj\Debug\net48\TextExpander.pdb
